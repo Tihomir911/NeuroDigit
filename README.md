@@ -173,7 +173,6 @@ NeuroDigit/
 ├── Dockerfile
 └── README.md
 ```
-
 ## About
 
 NeuroDigit is an educational machine learning project focused on understanding how neural networks work internally.
